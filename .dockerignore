@@ -1,0 +1,6 @@
+node_modules
+dist
+.expo
+storage
+storage-test
+.env

@@ -1,0 +1,2 @@
+import { AMENITIES, BILL_CATEGORIES, EXPENSE_CATEGORIES, ISSUE_CATEGORIES, PERMISSIONS, STAFF_TEMPLATES, UTILITY_METHODS } from '../common/constants';
+export const AmenityList = { amenities: AMENITIES, issueCategories: ISSUE_CATEGORIES, expenseCategories: EXPENSE_CATEGORIES, billCategories: BILL_CATEGORIES, permissions: PERMISSIONS, staffTemplates: STAFF_TEMPLATES, utilityMethods: UTILITY_METHODS };
